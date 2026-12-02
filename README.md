@@ -62,6 +62,8 @@ cargo +stable build --release --locked
 
 我也承接工业上位机、设备通信和边缘计算方向的开发项目，欢迎交流合作。
 
+联系邮箱：[850649506@qq.com](mailto:850649506@qq.com)
+
 ## 许可证
 
 WireHub 源码以 **PolyForm Noncommercial 1.0.0** 公开，可按条款免费用于非商业目的。商业用途需另行取得授权。[许可证全文](LICENSE)

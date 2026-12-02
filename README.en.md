@@ -54,6 +54,8 @@ I’m Robin955, an industrial software engineer working on supervisory applicati
 
 I’m open to freelance projects involving supervisory software, device communications and edge computing.
 
+Email: [850649506@qq.com](mailto:850649506@qq.com)
+
 ## License
 
 The WireHub source is available for noncommercial use under **PolyForm Noncommercial 1.0.0**. Commercial use requires separate permission. [License](LICENSE)
