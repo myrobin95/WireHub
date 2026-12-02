@@ -6,7 +6,7 @@
 
 WireHub is a Rust desktop application for Windows that brings PLC acquisition, live tag monitoring and data publishing into one process. It uses **Kepware KEPServerEX (KepServer) as a benchmark** for connecting devices and managing tags. Organize devices by channel, inspect values, timestamps and quality, and publish the same readings to OPC UA clients or an MQTT broker.
 
-WireHub is in development. Its source is available for noncommercial use under **PolyForm Noncommercial 1.0.0**. Commercial use requires separate permission. [License](LICENSE)
+![WireHub monitoring four simulated tags with live values, quality indicators and an outlet temperature trend](docs/images/wirehub-workbench.png)
 
 ## Read your first tag without a PLC
 
@@ -53,3 +53,7 @@ The release build produces `target/release/wirehub.exe`. To report device compat
 I’m Robin955, an industrial software engineer working on supervisory applications, software architecture, industrial communications and edge computing. I enjoy building lightweight, reliable tools with Rust and .NET. I also maintain TailPouch, a remote access client for Windows. [GitHub profile](https://github.com/myrobin95) · [TailPouch](https://github.com/myrobin95/TailPouch)
 
 I’m open to freelance projects involving supervisory software, device communications and edge computing.
+
+## License
+
+The WireHub source is available for noncommercial use under **PolyForm Noncommercial 1.0.0**. Commercial use requires separate permission. [License](LICENSE)

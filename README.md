@@ -6,7 +6,7 @@
 
 WireHub 用 Rust 将 PLC 采集、实时点表和数据发布放进一个 Windows 桌面程序。它**对标 Kepware KEPServerEX（KepServer）** 的设备接入与 Tag 管理工作流。你可以把不同协议的设备组织在同一份工程中，查看每个点的值、质量和时间戳，再通过 OPC UA 或 MQTT 把数据交给上位系统。
 
-项目处于开发阶段，源码以 **PolyForm Noncommercial 1.0.0** 公开，可按条款免费用于非商业目的。商业用途需另行取得授权。[许可证全文](LICENSE)
+![WireHub 通过本地模拟通道采集四个 Tag，实时表显示点值与质量，下方展示出口温度趋势](docs/images/wirehub-workbench.png)
 
 ## 快速开始：在本机读取第一个点
 
@@ -61,3 +61,7 @@ cargo +stable build --release --locked
 我是 Robin955，一名工业软件工程师，主要做工业上位机、软件架构、工业通信与边缘计算。我喜欢用 Rust 和 .NET 开发轻量、可靠的软件。除了 WireHub，我也维护用于 Windows 远程访问的 TailPouch。[GitHub 主页](https://github.com/myrobin95) · [TailPouch](https://github.com/myrobin95/TailPouch)
 
 我也承接工业上位机、设备通信和边缘计算方向的开发项目，欢迎交流合作。
+
+## 许可证
+
+WireHub 源码以 **PolyForm Noncommercial 1.0.0** 公开，可按条款免费用于非商业目的。商业用途需另行取得授权。[许可证全文](LICENSE)
