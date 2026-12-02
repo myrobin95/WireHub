@@ -47,3 +47,9 @@ cargo +stable build --release --locked
 ```
 
 The release build produces `target/release/wirehub.exe`. To report device compatibility, include the model, firmware, protocol, expected and observed values, and a sanitized tag list or simulator project. [Open an issue](https://github.com/myrobin95/WireHub/issues)
+
+## About the author
+
+I’m Robin955, an industrial software engineer working on supervisory applications, software architecture, industrial communications and edge computing. I enjoy building lightweight, reliable tools with Rust and .NET. I also maintain TailPouch, a remote access client for Windows. [GitHub profile](https://github.com/myrobin95) · [TailPouch](https://github.com/myrobin95/TailPouch)
+
+I’m open to freelance projects involving supervisory software, device communications and edge computing.

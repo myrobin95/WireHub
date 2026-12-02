@@ -55,3 +55,9 @@ cargo +stable build --release --locked
 优化构建生成 `target/release/wirehub.exe`。开发新驱动可从数据模型、会话接口和计数器插件示例入手。[架构设计](docs/architecture.md) · [插件示例](sdk/README.md) · [MSI 打包](docs/desktop-and-installation.md)
 
 欢迎通过 Issue 提交设备兼容性报告。请注明设备型号、固件版本、协议、预期读数和实际结果，附上可复现问题的脱敏点表或模拟工程。[提交 Issue](https://github.com/myrobin95/WireHub/issues)
+
+## 关于作者
+
+我是 Robin955，一名工业软件工程师，主要做工业上位机、软件架构、工业通信与边缘计算。我喜欢用 Rust 和 .NET 开发轻量、可靠的软件。除了 WireHub，我也维护用于 Windows 远程访问的 TailPouch。[GitHub 主页](https://github.com/myrobin95) · [TailPouch](https://github.com/myrobin95/TailPouch)
+
+我也承接工业上位机、设备通信和边缘计算方向的开发项目，欢迎交流合作。
