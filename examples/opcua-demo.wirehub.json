@@ -1,0 +1,54 @@
+{
+  "format_version": 1,
+  "name": "WireHub OPC UA 演示",
+  "channels": [
+    {
+      "name": "本地模拟通道",
+      "driver": "simulator",
+      "parameters": {},
+      "timeout_ms": 1500,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "sim-001",
+          "name": "模拟设备 01",
+          "address": "local/sim-001",
+          "parameters": {},
+          "scan_ms": 500,
+          "groups": [
+            {
+              "name": "过程变量",
+              "tags": [
+                {
+                  "id": "sim-001.temperature",
+                  "name": "出口温度",
+                  "address": "temperature",
+                  "data_type": "Double",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "°C",
+                  "description": "模拟换热回路的出口温度"
+                },
+                {
+                  "id": "sim-001.valve",
+                  "name": "阀门反馈",
+                  "address": "valve",
+                  "data_type": "Bool",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": "模拟阀位变化"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "opc_ua": {
+    "endpoint": "127.0.0.1:4840",
+    "namespace_id": "38ca4307-0ecc-4da7-bfd8-620fce6ccb76",
+    "security": "LocalReadOnly"
+  }
+}

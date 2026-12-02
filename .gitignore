@@ -1,0 +1,10 @@
+/target/
+*.wirehub.json
+!/examples/*.wirehub.json
+.env
+.env.*
+*.log
+*.pem
+*.key
+*.pfx
+*.p12

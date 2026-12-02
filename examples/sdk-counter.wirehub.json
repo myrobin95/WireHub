@@ -1,0 +1,39 @@
+{
+  "format_version": 1,
+  "name": "外部插件计数器",
+  "channels": [
+    {
+      "name": "SDK 示例",
+      "driver": "sdk-counter",
+      "parameters": {},
+      "timeout_ms": 1500,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "sdk-001",
+          "name": "SDK Counter",
+          "address": "local",
+          "parameters": {},
+          "scan_ms": 500,
+          "groups": [
+            {
+              "name": "过程变量",
+              "tags": [
+                {
+                  "id": "sdk-001.counter",
+                  "name": "计数器",
+                  "address": "counter",
+                  "data_type": "Int32",
+                  "access": "ReadWrite",
+                  "scan_ms": null,
+                  "unit": "次",
+                  "description": "SDK 示例进程内计数变量"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

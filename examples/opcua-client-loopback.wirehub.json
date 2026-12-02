@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "name": "WireHub OPC UA Client 回环",
+  "channels": [
+    {
+      "name": "OPC UA Client",
+      "driver": "opc-ua-client",
+      "parameters": {},
+      "timeout_ms": 3000,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "wirehub-loopback",
+          "name": "本机 OPC UA 演示端点",
+          "address": "opc.tcp://127.0.0.1:4840",
+          "scan_ms": 500,
+          "parameters": {
+            "security": "local-read-only",
+            "subscribe": true
+          },
+          "groups": [
+            {
+              "name": "远端模拟点",
+              "tags": [
+                {
+                  "id": "relay-temperature",
+                  "name": "远端出口温度",
+                  "address": "nsu=urn:wirehub:project:38ca4307-0ecc-4da7-bfd8-620fce6ccb76;s=tag/sim-001.temperature",
+                  "data_type": "Double",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "°C",
+                  "description": "读取本机另一 WireHub 实例发布的模拟温度"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+[workspace]
+members = [
+    "app",
+    "crates/ads",
+    "crates/core",
+    "crates/custom",
+    "crates/mc",
+    "crates/modbus",
+    "crates/mqtt",
+    "crates/opcua",
+    "crates/plugin",
+    "crates/s7",
+    "crates/simulator",
+]
+default-members = ["app"]
+resolver = "2"
+
+[workspace.package]
+edition = "2024"
+publish = false
+
+[workspace.dependencies]
+wirehub-core = { path = "crates/core" }
+tokio = { version = "1", features = ["rt-multi-thread", "sync", "time", "macros", "net"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+anyhow = "1"
+async-trait = "0.1"
+tracing = "0.1"
+
+[profile.dev]
+debug = 0
+incremental = false

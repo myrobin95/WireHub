@@ -1,0 +1,11 @@
+[package]
+name = "wirehub-ads"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+wirehub-core.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+ads = "=0.4.4"

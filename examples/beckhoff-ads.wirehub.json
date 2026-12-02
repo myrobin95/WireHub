@@ -1,0 +1,52 @@
+{
+  "format_version": 1,
+  "name": "Beckhoff ADS 台架",
+  "channels": [
+    {
+      "name": "Beckhoff ADS 台架",
+      "driver": "beckhoff-ads",
+      "parameters": {},
+      "timeout_ms": 1500,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "beckhoff-ads-01",
+          "name": "TwinCAT 测试设备",
+          "address": "127.0.0.1:14898",
+          "parameters": {
+            "ams_net_id": "1.2.3.4.1.1",
+            "ads_port": 851
+          },
+          "scan_ms": 500,
+          "groups": [
+            {
+              "name": "台架点位",
+              "tags": [
+                {
+                  "id": "ads.counter",
+                  "name": "计数",
+                  "address": "MAIN.Counter",
+                  "data_type": "Int32",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": ""
+                },
+                {
+                  "id": "ads.ready",
+                  "name": "就绪",
+                  "address": "MAIN.Ready",
+                  "data_type": "Bool",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

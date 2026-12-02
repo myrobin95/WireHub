@@ -1,0 +1,16 @@
+[package]
+name = "wirehub-modbus"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+wirehub-core.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+crc = "3.4"
+tokio.workspace = true
+tokio-modbus = { version = "=0.17.0", default-features = false, features = ["tcp", "rtu"] }
+tokio-serial = { version = "=5.5.0", default-features = false }
+
+[dev-dependencies]
+tokio-modbus = { version = "=0.17.0", default-features = false, features = ["tcp-server", "rtu-server"] }

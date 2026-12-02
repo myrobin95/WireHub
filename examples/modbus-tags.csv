@@ -1,0 +1,3 @@
+device_id,group,tag_name,address,data_type,access,tag_id,scan_ms,unit,description
+modbus-tcp-01,台架点位,计数,holding:0,UInt32,ReadOnly,mb.counter,500,次,更新模板中的计数点
+modbus-tcp-01,台架点位,离散输入,discrete:0,Bool,ReadOnly,,500,,增加一个只读输入

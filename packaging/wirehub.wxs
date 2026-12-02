@@ -1,0 +1,26 @@
+<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+  <Package Name="WireHub" Manufacturer="WireHub" Version="$(var.ProductVersion)"
+           UpgradeCode="{C526269F-3311-44BD-AD20-40C3DDE66E30}" Scope="perUser">
+    <MajorUpgrade AllowSameVersionUpgrades="yes" DowngradeErrorMessage="A newer WireHub is already installed." />
+    <MediaTemplate EmbedCab="yes" />
+    <Icon Id="WireHub.ico" SourceFile="$(var.AppIcon)" />
+    <Property Id="ARPPRODUCTICON" Value="WireHub.ico" />
+    <StandardDirectory Id="LocalAppDataFolder">
+      <Directory Id="INSTALLFOLDER" Name="WireHub Desktop">
+        <Component Id="WireHubApp" Guid="{045BA536-E87F-4776-854B-B86A2BDD0795}">
+          <File Id="WireHubExe" Source="$(var.Executable)" />
+          <File Source="$(var.Runtime)" />
+          <Shortcut Id="StartWireHub" Directory="ProgramMenuFolder" Name="WireHub"
+                    WorkingDirectory="INSTALLFOLDER" Target="[INSTALLFOLDER]wirehub.exe"
+                    Icon="WireHub.ico" IconIndex="0" />
+          <RegistryValue Root="HKCU" Key="Software\WireHub\Desktop" Name="Installed"
+                         Value="1" Type="integer" KeyPath="yes" />
+          <RemoveFolder Id="RemoveProgram" On="uninstall" />
+        </Component>
+      </Directory>
+    </StandardDirectory>
+    <Feature Id="WireHub" Title="WireHub" Level="1">
+      <ComponentRef Id="WireHubApp" />
+    </Feature>
+  </Package>
+</Wix>

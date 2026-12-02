@@ -1,0 +1,57 @@
+{
+  "format_version": 1,
+  "name": "WireHub 工程量换算演示",
+  "channels": [
+    {
+      "name": "本地模拟通道",
+      "driver": "simulator",
+      "parameters": {},
+      "timeout_ms": 1500,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "sim-scale",
+          "name": "模拟温度",
+          "address": "local/sim-scale",
+          "parameters": {},
+          "scan_ms": 500,
+          "groups": [
+            {
+              "name": "温度",
+              "tags": [
+                {
+                  "id": "temperature-c",
+                  "name": "原始温度",
+                  "address": "temperature",
+                  "data_type": "Double",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "°C",
+                  "description": "模拟器返回的摄氏温度"
+                },
+                {
+                  "id": "temperature-f",
+                  "name": "工程量温度",
+                  "address": "temperature",
+                  "data_type": "Double",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "°F",
+                  "description": "将同一数据源从摄氏换算为华氏",
+                  "scaling": {
+                    "raw_low": 0,
+                    "raw_high": 100,
+                    "engineering_low": 32,
+                    "engineering_high": 212,
+                    "clamp_low": false,
+                    "clamp_high": false
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

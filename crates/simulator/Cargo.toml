@@ -1,0 +1,13 @@
+[package]
+name = "wirehub-simulator"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+wirehub-core.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+tokio.workspace = true

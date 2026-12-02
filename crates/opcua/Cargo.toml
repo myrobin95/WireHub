@@ -1,0 +1,19 @@
+[package]
+name = "wirehub-opcua"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+wirehub-core.workspace = true
+anyhow.workspace = true
+async-trait.workspace = true
+tokio.workspace = true
+tempfile = "3"
+chrono = { version = "0.4", default-features = false, features = ["std"] }
+tracing.workspace = true
+async-opcua = { version = "=0.19.0", default-features = false, features = ["server", "client"] }
+url = "2"
+percent-encoding = "2"
+
+[dev-dependencies]
+tracing-subscriber = "0.3"

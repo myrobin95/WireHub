@@ -1,0 +1,62 @@
+{
+  "format_version": 1,
+  "name": "Modbus TCP 台架",
+  "channels": [
+    {
+      "name": "Modbus TCP 台架",
+      "driver": "modbus-tcp",
+      "parameters": {},
+      "timeout_ms": 1500,
+      "reconnect_ms": 1000,
+      "devices": [
+        {
+          "id": "modbus-tcp-01",
+          "name": "Modbus 测试设备",
+          "address": "127.0.0.1:1502",
+          "parameters": {
+            "unit_id": 1,
+            "word_order": "high_first"
+          },
+          "scan_ms": 500,
+          "groups": [
+            {
+              "name": "台架点位",
+              "tags": [
+                {
+                  "id": "mb.status",
+                  "name": "阀门反馈",
+                  "address": "coil:0",
+                  "data_type": "Bool",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": ""
+                },
+                {
+                  "id": "mb.counter",
+                  "name": "计数",
+                  "address": "holding:0",
+                  "data_type": "UInt32",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": ""
+                },
+                {
+                  "id": "mb.pressure",
+                  "name": "压力",
+                  "address": "input:0",
+                  "data_type": "Float",
+                  "access": "ReadOnly",
+                  "scan_ms": null,
+                  "unit": "",
+                  "description": ""
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+[package]
+name = "wirehub-custom"
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+wirehub-core.workspace = true
+async-trait.workspace = true
+anyhow.workspace = true
+tokio = { workspace = true, features = ["io-util"] }
+tokio-serial = { version = "=5.5.0", default-features = false }
